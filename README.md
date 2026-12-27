@@ -2,7 +2,7 @@
 
 A higher manufacturing value in current US dollars can coincide with a declining share of value added. This project separates two accounting contributions and audits how country identifiers and sector definitions affect the comparison.
 
-![Endpoint comparison across 177 economies](sector_finding.svg)
+![Endpoint comparison across 177 economies](finding.svg)
 
 ## Empirical run · 2005–2024
 
@@ -27,8 +27,8 @@ Use numeric country IDs for the accounts and an explicit label crosswalk for emp
 Keep the files together at the repository root. Tested with Python 3.12. From a clean environment run
 
 ```bash
-python -m pip install -r requirements-sector.txt
-python sector_analysis.py
+python -m pip install -r requirements.txt
+python analysis.py
 ```
 
 After installation the analysis runs offline. Inspect `results/comparison.csv` for source matches, `yearly.csv` for coverage, `unlinked_labels.csv` for unmatched employment labels including aggregates, and `decomposition.csv` for the 177 endpoint observations. Only observed values enter the ratios. The grid retains missing years so employment coverage can be checked independently.
